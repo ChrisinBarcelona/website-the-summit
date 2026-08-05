@@ -4,7 +4,7 @@ A single-page, scroll-driven portfolio built with **React**, **Vite**, **Tailwin
 
 ## Live site
 
-Hosted on GitHub Pages at: `https://<your-username>.github.io/website-the-summit/`
+Hosted on GitHub Pages at: `https://chrisinbarcelona.github.io/website-the-summit/`
 
 ## Getting started
 
