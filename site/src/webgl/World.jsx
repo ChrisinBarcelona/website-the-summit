@@ -9,17 +9,33 @@ import { CampfireScene } from './scenes/CampfireScene'
 import { BridgeScene } from './scenes/BridgeScene'
 import { SummitScene } from './scenes/SummitScene'
 
-export function World({ progress, reducedMotion = false }) {
-  if (reducedMotion) {
-    return (
-      <div
-        className="fixed inset-0 z-0"
-        style={{
-          background: 'radial-gradient(circle at 50% 30%, #1a1815 0%, #0a0a0c 70%)',
-        }}
-        aria-hidden="true"
-      />
+function hasWebGL() {
+  try {
+    const canvas = document.createElement('canvas')
+    return Boolean(
+      window.WebGLRenderingContext &&
+        (canvas.getContext('webgl') || canvas.getContext('experimental-webgl'))
     )
+  } catch {
+    return false
+  }
+}
+
+function StaticBackground() {
+  return (
+    <div
+      className="fixed inset-0 z-0"
+      style={{
+        background: 'radial-gradient(circle at 50% 30%, #1a1815 0%, #0a0a0c 70%)',
+      }}
+      aria-hidden="true"
+    />
+  )
+}
+
+export function World({ progress, reducedMotion = false }) {
+  if (reducedMotion || !hasWebGL()) {
+    return <StaticBackground />
   }
 
   return (
