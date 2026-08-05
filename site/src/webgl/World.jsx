@@ -44,3 +44,5 @@ export function World({ progress, reducedMotion = false }) {
     </div>
   )
 }
+
+export default World
