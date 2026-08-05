@@ -1,5 +1,5 @@
 import { ArrowDown } from 'lucide-react'
-import ReactMarkdown from 'react-markdown'
+import Markdown from 'react-markdown'
 
 export function Hero({ content }) {
   if (!content) return null
@@ -15,7 +15,7 @@ export function Hero({ content }) {
       className="relative min-h-screen flex flex-col items-center justify-center px-6 text-center"
     >
       <div className="max-w-4xl mx-auto">
-        <ReactMarkdown
+        <Markdown
           components={{
             h1: ({ children }) => (
               <h1 className="text-5xl md:text-8xl font-light tracking-tighter mb-6 leading-none">
@@ -30,7 +30,7 @@ export function Hero({ content }) {
           }}
         >
           {content.body}
-        </ReactMarkdown>
+        </Markdown>
 
         <button
           onClick={scrollToNext}

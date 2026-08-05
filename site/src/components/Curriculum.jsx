@@ -1,4 +1,4 @@
-import ReactMarkdown from 'react-markdown'
+import Markdown from 'react-markdown'
 import { cornerstones } from '../content'
 
 export function Curriculum() {
@@ -18,7 +18,7 @@ export function Curriculum() {
               key={module.id}
               className="bg-cave/60 backdrop-blur-sm rounded-xl p-6 border border-white/5 hover:border-clarity/30 transition-colors"
             >
-              <ReactMarkdown
+              <Markdown
                 components={{
                   h2: ({ children }) => (
                     <h3 className="text-xl font-medium mb-3 text-clarity">{children}</h3>
@@ -38,7 +38,7 @@ export function Curriculum() {
                 }}
               >
                 {`${module.title}\n\n${module.body}`}
-              </ReactMarkdown>
+              </Markdown>
             </article>
           ))}
         </div>

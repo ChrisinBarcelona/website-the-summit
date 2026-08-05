@@ -1,4 +1,4 @@
-import ReactMarkdown from 'react-markdown'
+import Markdown from 'react-markdown'
 
 export function NarrativeSection({ section }) {
   const { id, content } = section
@@ -10,7 +10,7 @@ export function NarrativeSection({ section }) {
       className="relative min-h-screen flex items-center px-6 py-24"
     >
       <div className="max-w-3xl w-full mx-auto bg-cave/60 backdrop-blur-sm rounded-2xl p-8 md:p-12 border border-white/5">
-        <ReactMarkdown
+        <Markdown
           components={{
             h1: ({ children }) => (
               <h2 className="text-3xl md:text-5xl font-light tracking-tight mb-6 text-summit">
@@ -35,7 +35,7 @@ export function NarrativeSection({ section }) {
           }}
         >
           {content.body}
-        </ReactMarkdown>
+        </Markdown>
       </div>
     </section>
   )

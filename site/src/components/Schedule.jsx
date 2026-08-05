@@ -1,4 +1,4 @@
-import ReactMarkdown from 'react-markdown'
+import Markdown from 'react-markdown'
 import { schedule } from '../content'
 
 export function Schedule() {
@@ -20,7 +20,7 @@ export function Schedule() {
             >
               <div className="flex items-baseline gap-4 mb-4">
                 <span className="text-4xl font-light text-clarity/40">{String(index + 1).padStart(2, '0')}</span>
-                <ReactMarkdown
+                <Markdown
                   components={{
                     h2: ({ children }) => (
                       <h3 className="text-xl md:text-2xl font-medium">{children}</h3>
@@ -28,9 +28,9 @@ export function Schedule() {
                   }}
                 >
                   {week.title}
-                </ReactMarkdown>
+                </Markdown>
               </div>
-              <ReactMarkdown
+              <Markdown
                 components={{
                   p: ({ children }) => <p className="text-mist mb-4">{children}</p>,
                   ul: ({ children }) => <ul className="grid md:grid-cols-2 gap-2 text-sm text-summit/80">{children}</ul>,
@@ -39,7 +39,7 @@ export function Schedule() {
                 }}
               >
                 {week.body}
-              </ReactMarkdown>
+              </Markdown>
             </article>
           ))}
         </div>

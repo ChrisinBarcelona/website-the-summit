@@ -1,4 +1,4 @@
-import ReactMarkdown from 'react-markdown'
+import Markdown from 'react-markdown'
 import { workshops } from '../content'
 
 export function Workshops() {
@@ -18,7 +18,7 @@ export function Workshops() {
               key={item.id}
               className="bg-cave/60 backdrop-blur-sm rounded-xl p-6 md:p-8 border border-white/5 hover:border-ember/30 transition-colors"
             >
-              <ReactMarkdown
+              <Markdown
                 components={{
                   h2: ({ children }) => (
                     <h3 className="text-2xl font-medium mb-3 text-ember">{children}</h3>
@@ -28,7 +28,7 @@ export function Workshops() {
                 }}
               >
                 {`${item.title}\n\n${item.body}`}
-              </ReactMarkdown>
+              </Markdown>
             </article>
           ))}
         </div>
